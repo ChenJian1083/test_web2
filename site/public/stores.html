@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UrbanCurator | Discover Local Merchants</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#4f1c00",
+                    "primary": "#9c3f00",
+                    "on-surface": "#2c2f30",
+                    "inverse-primary": "#fe6b00",
+                    "primary-fixed": "#ff7a2f",
+                    "on-secondary": "#f5f2f1",
+                    "primary-fixed-dim": "#f66700",
+                    "error-container": "#f95630",
+                    "background": "#f5f6f7",
+                    "on-tertiary-fixed": "#372400",
+                    "inverse-on-surface": "#9b9d9e",
+                    "on-primary": "#fff0ea",
+                    "tertiary-dim": "#6b4900",
+                    "on-primary-fixed": "#000000",
+                    "error-dim": "#b92902",
+                    "surface-variant": "#dadddf",
+                    "outline": "#757778",
+                    "on-surface-variant": "#595c5d",
+                    "surface-container-highest": "#dadddf",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-tertiary-fixed-variant": "#5e4000",
+                    "primary-dim": "#893600",
+                    "on-error": "#ffefec",
+                    "secondary-dim": "#504f4f",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "on-secondary-fixed": "#403f3f",
+                    "tertiary-container": "#fbb423",
+                    "on-background": "#2c2f30",
+                    "surface-bright": "#f5f6f7",
+                    "on-error-container": "#520c00",
+                    "tertiary": "#7a5400",
+                    "tertiary-fixed": "#fbb423",
+                    "surface-tint": "#9c3f00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#e6e8ea",
+                    "on-tertiary": "#fff1df",
+                    "on-secondary-container": "#525151",
+                    "surface-container-low": "#eff1f2",
+                    "error": "#b02500",
+                    "tertiary-fixed-dim": "#eba60f",
+                    "surface": "#f5f6f7",
+                    "primary-container": "#ff7a2f",
+                    "on-primary-container": "#401500",
+                    "secondary-container": "#e5e2e1",
+                    "secondary": "#5c5b5b",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "inverse-surface": "#0c0f10",
+                    "surface-container-high": "#e0e3e4",
+                    "surface-dim": "#d1d5d7",
+                    "outline-variant": "#abadae",
+                    "on-tertiary-container": "#523700"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-line-rule { border: none !important; }
+      .tonal-layering { background-color: var(--tw-bg-opacity); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-xl shadow-sm dark:shadow-none no-line-rule">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-extrabold tracking-tighter text-orange-600 dark:text-orange-500">UrbanCurator</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="font-['Plus_Jakarta_Sans'] font-bold text-sm tracking-tight text-orange-600 dark:text-orange-500 border-b-2 border-orange-600" href="#">Discover</a>
+<a class="font-['Plus_Jakarta_Sans'] font-bold text-sm tracking-tight text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-all duration-300" href="#">Trending</a>
+<a class="font-['Plus_Jakarta_Sans'] font-bold text-sm tracking-tight text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-all duration-300" href="#">Members</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full outline-variant/15 outline-1 outline">
+<span class="material-symbols-outlined text-zinc-400 text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-body px-2 w-64" placeholder="Search curated stores..." type="text"/>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-400">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-zinc-600 dark:text-zinc-400">favorite</span>
+</button>
+<img alt="User profile" class="w-10 h-10 rounded-full object-cover ml-2" data-alt="close-up portrait of a stylish man with a neat beard and smiling eyes in a bright modern studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH6dBGlBFkFkediO_VnDmKDutL_36FEoMSyDrMgq_-GI-U19U0pjIszagDSBTTOHWusH_avxTGWyydCTJ2hNMKXydEJduieh4vC6A6TxzG6QNi9DTF4aLhfxqcXJSHlOw4n59-L4Flk9oS6YbDPFXbrWCV7-sEsqrMDBtvxyxeDKDu2CT5x59B_nc_F0nSqHCC7m1LKdU1aIsAzFTVI15sV5-jI__r70OClZ0gdfrR0-DtOmZSP3MuFauUA1qYuZYlTryJGIPyqilx"/>
+</div>
+</div>
+</div>
+</nav>
+<main class="max-w-screen-2xl mx-auto px-6 py-8">
+<!-- Breadcrumb & Title -->
+<div class="mb-10">
+<nav class="flex items-center gap-2 text-sm text-secondary font-body mb-2">
+<span>Home</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="font-semibold text-on-surface">Stores</span>
+</nav>
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Discover Local Merchants</h1>
+</div>
+<!-- Filter Bar Shell -->
+<section class="mb-12 flex flex-col gap-6">
+<!-- Categories -->
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-6 py-2.5 rounded-full bg-primary text-on-primary font-semibold text-sm transition-all shadow-sm">All</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm hover:bg-surface-container-high transition-all">Dining</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm hover:bg-surface-container-high transition-all">Beauty</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm hover:bg-surface-container-high transition-all">Leisure</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant font-medium text-sm hover:bg-surface-container-high transition-all">Travel</button>
+</div>
+<!-- Functional Filters -->
+<div class="flex flex-wrap items-center justify-between gap-6 py-4 px-6 rounded-2xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-wrap items-center gap-8">
+<div class="flex flex-col gap-1.5">
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider">Rating</span>
+<div class="flex items-center gap-3">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 text-primary border-outline-variant focus:ring-primary" name="rating" type="radio"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">4.5+</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 text-primary border-outline-variant focus:ring-primary" name="rating" type="radio"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">4.0+</span>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<span class="text-[10px] font-bold text-outline uppercase tracking-wider">Sort By</span>
+<div class="flex items-center gap-4">
+<button class="text-sm font-bold text-primary flex items-center gap-1">
+                                Distance <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="text-sm font-medium text-on-surface-variant hover:text-primary">Rating</button>
+<button class="text-sm font-medium text-on-surface-variant hover:text-primary">Popularity</button>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-outline font-medium">Showing 42 premium stores</span>
+</div>
+</div>
+</section>
+<!-- Merchant List (Masonry-inspired Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Merchant Card 1 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="interior of a modern high-end cocktail bar with warm ambient lighting, velvet seating, and polished wood textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxEn3ijBXoPqbzBtcOYX3JM3I_HIqRTyHpkFX3VZ2oPGDv2Dinq-TRFxDJlTALqZfEnFRknio0kChiJG_fl9TRhhGI0H6l0xGLfPuR6rwphAUVkRb9Etd0fu8vBwnIShsptKVDWFeu1gq4l0PhauQ5BYdZegWNVSjY06DXwKzziHQHtC0612gFLYY0XT0zazvW0yb_KjhoZtwupio3IwAam_HqxztJ0ujGapLHOIBWOfuxNwfHApkgE1wb_p-tzgRAocMb43b_4rC9"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-tighter">Hot Discovery</span>
+</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">The Gilded Shaker</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.9</span>
+<span class="text-sm text-outline">(1.2k reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">0.8 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">Fine Dining • $80-$120 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-primary/5 rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-primary uppercase tracking-widest">Active Voucher</span>
+<span class="text-xs font-semibold text-primary">Limited</span>
+</div>
+<p class="text-lg font-extrabold text-primary-fixed-variant">$99 for $150 Value</p>
+</div>
+</div>
+</div>
+<!-- Merchant Card 2 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="serene luxury spa treatment room with soft linen, aromatic candles, and minimalist stone aesthetics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqXHSlkEKkv59CTPOMRu4GcmMyMCA1BIaMU3WbzmtHAxOUn4DwWUPMIU2gyHGdZ3_xZ6VnjFXQ755T7RLnf_7nYP7u8fd4zn9RTM-RiPKl0tdkI7aG_EyO_3rQqDlQi1Xzf09vykGhH_gExhx_7wJzjZfBuJb8Q4hr2rsobfY6DgbM0DoESvAHJ7-CFao1ryQSsraodrmilciSchGaUbM4SDHBhJbFO3T6rKlH2BEJs5418DFVRfvUZS2SGjipaL_XL4pYw4jTc5z_"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-tighter">Member Choice</span>
+</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">Ethereal Wellness</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.7</span>
+<span class="text-sm text-outline">(856 reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">1.4 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">Spa &amp; Body • $150-$300 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-primary/5 rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-primary uppercase tracking-widest">Active Voucher</span>
+</div>
+<p class="text-lg font-extrabold text-primary-fixed-variant">$200 for $350 Value</p>
+</div>
+</div>
+</div>
+<!-- Merchant Card 3 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="chic upscale urban restaurant exterior at twilight with glowing pendant lights and outdoor patrons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoWEY_t4HiV_ykuPqhxi3E4aPPMwmR8uC7oWEXoLRuCo14gGW9lUPowwr74TQ0oG6abkZLbY_h8Yz-0woabwOCBjrmzyyOICaNFv6d7H6RI_QrCcxJPjqYq88R5cptJbcYgJW0VzkAycWpZyYB1xmMglMWd51pVhbf4LFyH0BRrxm91XOhM4heqm9B_OJ-4HfQjvNkckvlaTcOiRFFFamlJVvP0DymBdZr5sHu_YW2-Xpbnu7_a-qW2J-4U0IVeBf0wU7hDEFdhd4J"/>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">Bistro L'Avenue</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.8</span>
+<span class="text-sm text-outline">(2.4k reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">2.1 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">French Cuisine • $60-$90 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-outline uppercase tracking-widest">Active Voucher</span>
+</div>
+<p class="text-lg font-extrabold text-on-surface">$45 for $75 Value</p>
+</div>
+</div>
+</div>
+<!-- Merchant Card 4 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="vibrant tropical resort pool area with elegant white sun loungers and crystal blue water under a clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmnRSeezfV14gd6s75RuZMyT0cuiLe-yCcAApD7QsWOmFryEJOIdBZq9TCoPWcoLqQkF6SzCVJKbH5qPsU9gb6ls7NlVUE_yeja9h_-g_J_STIemBKgIFW5Gt48fnfn22JLyy0D0dHS-9lVBc4e-8qlND2MXgs-2GkTvgqqNpp12Pu-_-Rd86wNa-8kHyb1hu4YGfrXRTSTb16acBDc2TrML9173fdX3QNO3PPVjplo58e1t5NevDWE0O999gdh_yv69pKXdECSHp6"/>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">Azure Day Club</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.5</span>
+<span class="text-sm text-outline">(432 reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">3.5 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">Leisure • $40-$70 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-outline uppercase tracking-widest">Active Voucher</span>
+</div>
+<p class="text-lg font-extrabold text-on-surface">$25 Day Pass</p>
+</div>
+</div>
+</div>
+<!-- Merchant Card 5 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="minimalist white studio space with large windows and wooden floors for art and leisure classes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJUWyPs6e4YK6tJJT1iL2Y9UkhNCg68piNZClYVItR9APGGftZnmOf1Zh0DdlK1b9EPLY8CXiwZ2sPUVSJV3E0X75osQCpg7Yr-uD_EGJ79H2sF3w98Ft7BjUf_8fo5YmEtk89kOeeTmEJal2vgG_dScDTky30UghXifNbxmKiiSkbwkxmwVtMH1meU7vmzx-tIHomHitbJ23SC7g86OsGa-d11Qw7i5wb2MdEB64OKjJB4-Kus-VYHo917V8J6zkSS4uFhwmq1rb-"/>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">Studio 24 Workshops</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.9</span>
+<span class="text-sm text-outline">(92 reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">0.5 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">Leisure • $50-$100 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-primary/5 rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-primary uppercase tracking-widest">Active Voucher</span>
+</div>
+<p class="text-lg font-extrabold text-primary-fixed-variant">$60 for $100 Class Pack</p>
+</div>
+</div>
+</div>
+<!-- Merchant Card 6 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:scale-[1.02]">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="detailed close-up of high-quality coffee beans and a steaming cup of latte art in a sunlit boutique cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI_hy2zDgdt1lLGrGaRMNymkT5cyej9g80h7vwrZrVTy6TyuD5m1475jNMqJU8px10yzNfmUU2PUUxUallRNmQaTexbmaaFsEfL4XXitS3Y5Dd6jT6qb454khvF78qSkeDDgpaVDe4QpgnyLiE3CPiPpxMmaHVZUVVQw7qrpRteBiY5sLZnvvTz6W_9pm0itP9JyBlEKdcEvCEiaWFa9Y5wHdQvgpZPxO2OR4iPZm4cciWXdAuMlgrubw1TqH_4Osbx28mgpQhWKOa"/>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface tracking-tight">Origin Coffee Roasters</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-on-surface">4.6</span>
+<span class="text-sm text-outline">(3.1k reviews)</span>
+</div>
+</div>
+<span class="text-sm font-medium text-primary bg-primary/5 px-3 py-1 rounded-full">1.2 mi</span>
+</div>
+<div class="flex items-center justify-between py-3">
+<span class="text-sm text-secondary font-medium">Dining • $5-$15 pp</span>
+<button class="p-2 rounded-full bg-surface-container text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-[11px] font-bold text-outline uppercase tracking-widest">Active Voucher</span>
+</div>
+<p class="text-lg font-extrabold text-on-surface">$10 for $20 Credit</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex items-center justify-center gap-2">
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-secondary hover:text-primary transition-all shadow-sm">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary text-on-primary font-bold shadow-sm">1</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface font-semibold hover:bg-surface-container transition-all shadow-sm">2</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface font-semibold hover:bg-surface-container transition-all shadow-sm">3</button>
+<span class="w-12 h-12 flex items-center justify-center text-outline">...</span>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface font-semibold hover:bg-surface-container transition-all shadow-sm">8</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest text-secondary hover:text-primary transition-all shadow-sm">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-20 bg-zinc-100 dark:bg-zinc-950 no-line-rule">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="flex flex-col gap-4">
+<span class="text-lg font-bold text-zinc-800 dark:text-zinc-200">UrbanCurator</span>
+<p class="font-['Inter'] text-sm text-zinc-500 max-w-sm">Curating the finest local experiences and high-value invitations for the modern urban explorer.</p>
+<p class="font-['Inter'] text-sm text-zinc-500">© 2024 UrbanCurator. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap gap-x-8 gap-y-4 md:justify-end">
+<a class="font-['Inter'] text-sm text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 underline underline-offset-4 opacity-80 hover:opacity-100 transition-all" href="#">About Us</a>
+<a class="font-['Inter'] text-sm text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 underline underline-offset-4 opacity-80 hover:opacity-100 transition-all" href="#">Merchant Portal</a>
+<a class="font-['Inter'] text-sm text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 underline underline-offset-4 opacity-80 hover:opacity-100 transition-all" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 underline underline-offset-4 opacity-80 hover:opacity-100 transition-all" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    // Top Nav / Logo points to index.html
+    const headers = document.querySelectorAll('header span, header h1, header div.text-orange-600.font-bold');
+    headers.forEach(h => {
+        if(h.innerText && h.innerText.includes('UrbanCurator')) {
+            h.style.cursor = 'pointer';
+            h.addEventListener('click', () => window.location.href = 'index.html');
+        }
+    });
+
+    // Replace all links globally based on text
+    const links = document.querySelectorAll('a');
+    links.forEach(a => {
+        const t = a.innerText.toLowerCase();
+        if (t.includes('dining') || t.includes('beauty') || t.includes('stores')) {
+            a.href = 'stores.html';
+        } else if (t.includes('buy') || t.includes('deal')) {
+            a.href = 'product-detail.html';
+        } else if (t.includes('home')) {
+            a.href = 'index.html';
+        }
+    });
+
+    // Make buttons work
+    const buttons = document.querySelectorAll('button');
+    buttons.forEach(b => {
+        const text = b.innerText.toLowerCase();
+        if (text.includes('buy now') || text.includes('get deal')) {
+            b.addEventListener('click', (e) => {
+                e.stopPropagation();
+                window.location.href = 'product-detail.html';
+            });
+        }
+    });
+
+    // Make cards clickable
+    // In stores.html and index.html, the cards are often divs. We can just add click listeners to images.
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', (e) => {
+            // Find appropriate target
+            if (window.location.pathname.includes('stores.html')) {
+                window.location.href = 'store-detail.html';
+            } else if (window.location.pathname.includes('products.html')) {
+                window.location.href = 'product-detail.html';
+            } else {
+                // Determine based on some context, default to products or stores
+                // Let's just go to store-detail for demo
+                window.location.href = 'store-detail.html';
+            }
+        });
+    });
+
+    // Add a sticky floating nav at the bottom right for easy testing
+    const testNav = document.createElement('div');
+    testNav.style.position = 'fixed';
+    testNav.style.bottom = '20px';
+    testNav.style.right = '20px';
+    testNav.style.backgroundColor = 'rgba(0,0,0,0.8)';
+    testNav.style.color = 'white';
+    testNav.style.padding = '10px';
+    testNav.style.borderRadius = '8px';
+    testNav.style.zIndex = '9999';
+    testNav.style.display = 'flex';
+    testNav.style.flexDirection = 'column';
+    testNav.style.gap = '5px';
+    testNav.style.fontSize = '12px';
+    testNav.innerHTML = `
+        <b>Quick Navigation</b>
+        <a href="index.html" style="color:#FF6B00">Homepage</a>
+        <a href="stores.html" style="color:#FF6B00">Store List</a>
+        <a href="store-detail.html" style="color:#FF6B00">Store Detail</a>
+        <a href="products.html" style="color:#FF6B00">Product List</a>
+        <a href="product-detail.html" style="color:#FF6B00">Product Detail</a>
+    `;
+    document.body.appendChild(testNav);
+});
+</script>
+</body></html>

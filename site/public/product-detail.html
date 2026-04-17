@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Grill House - Dry-Aged Ribeye Set</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#7a5400",
+                    "surface-bright": "#f5f6f7",
+                    "on-error-container": "#520c00",
+                    "tertiary-container": "#fbb423",
+                    "on-background": "#2c2f30",
+                    "on-secondary-fixed": "#403f3f",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "secondary-dim": "#504f4f",
+                    "on-error": "#ffefec",
+                    "on-secondary-container": "#525151",
+                    "surface-container": "#e6e8ea",
+                    "on-tertiary": "#fff1df",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#9c3f00",
+                    "tertiary-fixed": "#fbb423",
+                    "on-primary-container": "#401500",
+                    "primary-container": "#ff7a2f",
+                    "tertiary-fixed-dim": "#eba60f",
+                    "surface": "#f5f6f7",
+                    "error": "#b02500",
+                    "surface-container-low": "#eff1f2",
+                    "outline-variant": "#abadae",
+                    "on-tertiary-container": "#523700",
+                    "surface-container-high": "#e0e3e4",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "inverse-surface": "#0c0f10",
+                    "secondary": "#5c5b5b",
+                    "secondary-container": "#e5e2e1",
+                    "background": "#f5f6f7",
+                    "error-container": "#f95630",
+                    "primary-fixed-dim": "#f66700",
+                    "primary-fixed": "#ff7a2f",
+                    "on-secondary": "#f5f2f1",
+                    "inverse-primary": "#fe6b00",
+                    "primary": "#9c3f00",
+                    "on-surface": "#2c2f30",
+                    "on-primary-fixed-variant": "#4f1c00",
+                    "inverse-on-surface": "#9b9d9e",
+                    "on-tertiary-fixed": "#372400",
+                    "surface-variant": "#dadddf",
+                    "error-dim": "#b92902",
+                    "tertiary-dim": "#6b4900",
+                    "on-primary-fixed": "#000000",
+                    "on-primary": "#fff0ea",
+                    "primary-dim": "#893600",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-tertiary-fixed-variant": "#5e4000",
+                    "surface-container-highest": "#dadddf",
+                    "on-surface-variant": "#595c5d",
+                    "outline": "#757778"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-white/70 dark:bg-zinc-900/70 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="text-xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-50 Plus Jakarta Sans font-bold">
+                The Grill House
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-orange-600 dark:text-orange-500 font-bold border-b-2 border-orange-600 pb-1 hover:text-orange-500 transition-colors duration-200" href="#">Explore</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 transition-colors duration-200" href="#">Saved</a>
+<a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-orange-500 transition-colors duration-200" href="#">My Vouchers</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-95 active:scale-90 transition-transform text-zinc-500">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+<button class="scale-95 active:scale-90 transition-transform text-orange-600">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8">
+<!-- Two-column Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+<!-- Left: Hero Image -->
+<div class="relative rounded-xl overflow-hidden group h-[500px]">
+<img alt="Dry-Aged Ribeye" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a perfectly seared dry-aged ribeye steak with coarse salt and fresh rosemary on a rustic dark stone plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrcOcoT0wzK4cBZWgaln3ZL4j6Oua8Q-DYOAsa1WRKlzSFMrdhsDtmb-cegvtr1YOSvQEntOcoAjkpG5oi4HwIRT0byPJyERruo-h2gIrXTWdKpqZPcki-e4A0gvaYPjRgQxWljcAqpHbO9ekCSbUFLq8Qi-BJxoNg4i7DN_NFlR8uJorvfS6x9AudcZ_kL7EK4fELcvcNKTUKXOuy4v_1juz9nKhhQ8sZ_rxlYoTQHFlODxP5sXTuRMw-2WxA-oOtnPEK8Nh4alC1"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-widest shadow-lg">Hot Deal</span>
+<span class="bg-white/90 backdrop-blur-md text-on-surface px-3 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-widest shadow-lg">Limited Time</span>
+</div>
+</div>
+<!-- Right: Deal Info Card -->
+<div class="bg-surface-container-lowest p-8 lg:p-10 rounded-xl shadow-[0_4px_24px_rgba(44,47,48,0.04)] flex flex-col justify-center">
+<div class="mb-2 flex items-center gap-2 text-secondary font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="restaurant">restaurant</span>
+<span class="text-sm">The Grill House • 2.5km away</span>
+</div>
+<h1 class="text-4xl lg:text-5xl font-extrabold text-on-surface mb-6 leading-tight tracking-tight">Dry-Aged Ribeye Set for 2</h1>
+<div class="flex items-baseline gap-4 mb-8">
+<span class="text-5xl font-extrabold text-primary-container">$120</span>
+<span class="text-xl text-outline line-through">$200</span>
+<span class="ml-auto text-sm font-semibold text-secondary flex items-center gap-1 bg-surface-container-low px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                        Sold 500+ this week
+                    </span>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all active:scale-[0.98] mb-6">
+                    Buy Now
+                </button>
+<!-- Icons Row -->
+<div class="grid grid-cols-3 gap-4 pt-6 border-t border-transparent">
+<div class="flex flex-col items-center gap-2 text-center">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</div>
+<span class="text-[11px] font-semibold text-on-surface-variant uppercase">Valid 30 days</span>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</div>
+<span class="text-[11px] font-semibold text-on-surface-variant uppercase">Req. Booking</span>
+</div>
+<div class="flex flex-col items-center gap-2 text-center">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="assignment_return">assignment_return</span>
+</div>
+<span class="text-[11px] font-semibold text-on-surface-variant uppercase">Refundable</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Left: Deal Details & Merchant Info -->
+<div class="lg:col-span-2 space-y-12">
+<!-- Deal Details Section -->
+<section>
+<h2 class="text-2xl font-extrabold text-on-surface mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-primary rounded-full"></span>
+                        Deal Details
+                    </h2>
+<div class="bg-surface-container-low rounded-xl p-8 space-y-6">
+<div class="flex justify-between items-center p-4 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="dinner_dining">dinner_dining</span>
+</div>
+<span class="font-bold text-on-surface">250g Dry-Aged Ribeye</span>
+</div>
+<span class="text-primary font-extrabold">x1</span>
+</div>
+<div class="flex justify-between items-center p-4 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="wine_bar">wine_bar</span>
+</div>
+<span class="font-bold text-on-surface">House Red Wine</span>
+</div>
+<span class="text-primary font-extrabold">x2</span>
+</div>
+<div class="flex justify-between items-center p-4 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="cake">cake</span>
+</div>
+<span class="font-bold text-on-surface">Chef's Signature Dessert</span>
+</div>
+<span class="text-primary font-extrabold">x2</span>
+</div>
+</div>
+</section>
+<!-- Merchant Info Section -->
+<section>
+<h2 class="text-2xl font-extrabold text-on-surface mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-primary rounded-full"></span>
+                        Merchant Info
+                    </h2>
+<div class="bg-surface-container-low rounded-xl overflow-hidden flex flex-col md:flex-row">
+<div class="p-8 md:w-1/2">
+<div class="flex items-center gap-2 mb-4">
+<span class="text-tertiary-fixed font-bold text-lg flex items-center">
+                                    4.8 <span class="material-symbols-outlined text-sm ml-1" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</span>
+<span class="text-outline text-sm">(1,240 reviews)</span>
+</div>
+<h3 class="text-xl font-bold mb-4">The Grill House</h3>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<span class="text-sm text-on-surface-variant">123 Culinary Drive, Meatpacking District, NY 10014</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+<span class="text-sm text-on-surface-variant">+1 (555) 012-3456</span>
+</div>
+</div>
+<button class="mt-8 text-primary font-bold text-sm uppercase tracking-widest flex items-center gap-2 hover:translate-x-2 transition-transform">
+                                View Full Menu <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="md:w-1/2 h-64 md:h-auto min-h-[300px] relative">
+<img class="w-full h-full object-cover" data-alt="Minimalist map view of downtown urban grid with a custom highlighted orange pin at a street corner" data-location="New York City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9dLbX7aUhSqdkeyfP_0SMBHFFV-6Px-hnXvRtqyKHuvzuaNCNDXl_5xAGs0FYrXVsk3vEsrBwIndforS_FO3HK3Nl9cbDBE1SRuG7qptqEwD-w8RJxJ3rykaPjdVL3OqqD4B_tUkZh9o40JtAp26eKwlgwxfWa9bI3LvmylzeNYmaEkBXUjirdOzTxZoziYn9EZwOlFFyePZ9sX-LpecEx0yHWsDYKfFThtjwxr3oeR9riyfiZYW9SOVYHtlxx9eQfcx9C3t5r8af"/>
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right: Community Activity Carousel -->
+<aside>
+<h2 class="text-2xl font-extrabold text-on-surface mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-tertiary-container rounded-full"></span>
+                    Community
+                </h2>
+<div class="space-y-4">
+<!-- Activity Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-transparent hover:border-primary-container/10 transition-all">
+<div class="flex items-center gap-3 mb-3">
+<div class="flex -space-x-3">
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="Portrait of a smiling young man in a blue shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN8FKuxPsl2V8_gOw1mJptpLlJhkrBcoHRgYcZU59jmjYE5S2ONMtakrQdnLA6_T6YzSsWDudXltwDK4vN3Sfw_ctwvUWJu70q1JsnHAm-9tvUd6pzb49fMMHwLkOdko8xsIRoYrlKW_OcqiQbzuDTzMQoU4FkiJlz7BlBj-Aft129Rc8lWXtkEyfNEwrI-qQ76jT6pcdvqhXaWLeBZCZwqw2uH5M6lq5hQ5Df1rq8aUS1MAGejz1CLK0kJd5ZnKk0MabmMqXJfpw6"/>
+<img class="w-8 h-8 rounded-full border-2 border-surface" data-alt="Portrait of a woman with dark wavy hair smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZi1L9JEFoWcTNCMp949EPv0dqlIZQeVFYFOoO-r5_mLCYlKBnDUqqGT1fn5n5B-fEdI4FnM-AgGbfxw8FsxEXYr5yB4-EOuSrxqdybEWeITyCV0HzlqiJoKNdKIuavY2ghAViyl8xOcOwEN0qgRVQ4tc9cbuLBtbjx2JV5KAIUzWC6kGVUyyPZNtHHvX4iy3xiEBym7Qc9_ziT1kbmEYm6RfBMwkVHxqClwW48gm8_A2f4tPZiJFdK9DcpFdJD2xfWtlpAz7p-D-v"/>
+</div>
+<span class="text-[11px] font-bold text-primary uppercase">Purchased just now</span>
+</div>
+<p class="text-sm text-on-surface-variant italic font-body">"Best dry-aged steak I've had in years. The house red was a perfect pairing!"</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="font-bold text-xs">James T.</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-outline text-[10px]">Verified Buyer</span>
+</div>
+</div>
+<!-- Activity Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-8 h-8 rounded-full bg-orange-100 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+<span class="text-[11px] font-bold text-secondary uppercase">2 hours ago</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">"Atmosphere was incredible. Perfect for our anniversary dinner."</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="font-bold text-xs">Sarah L.</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span class="text-outline text-[10px]">Gold Member</span>
+</div>
+</div>
+<!-- CTA to all reviews -->
+<button class="w-full py-4 text-sm font-bold text-primary flex items-center justify-center gap-2 hover:bg-surface-container-low rounded-xl transition-colors">
+                        Read all 1,240 reviews
+                        <span class="material-symbols-outlined" data-icon="keyboard_arrow_right">keyboard_arrow_right</span>
+</button>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-20 bg-surface-container-high pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-2">
+<div class="text-2xl font-extrabold tracking-tight text-zinc-900 mb-6">The Grill House</div>
+<p class="text-on-surface-variant max-w-sm mb-8 leading-relaxed">
+                        Curating the city's finest culinary experiences. Every voucher is a high-end invitation to explore premium local dining.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-extrabold text-on-surface mb-6 uppercase tracking-wider text-xs">Platform</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">How it works</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Merchant Portal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-extrabold text-on-surface mb-6 uppercase tracking-wider text-xs">Support</h4>
+<ul class="space-y-4 text-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Safety Rules</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] font-semibold text-outline uppercase tracking-widest">
+<span>© 2024 The Grill House. An Urban Curator Experience.</span>
+<div class="flex gap-6">
+<a href="#">Terms</a>
+<a href="#">Privacy</a>
+<a href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Shell (BottomNavBar) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 bg-white dark:bg-zinc-900 shadow-[0_-4px_24px_rgba(0,0,0,0.06)] rounded-t-3xl tonal-layering bg-zinc-100 dark:bg-zinc-800">
+<a class="flex flex-col items-center justify-center text-orange-600 dark:text-orange-400 bg-orange-50 dark:bg-orange-950/30 rounded-2xl px-5 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="Plus Jakarta Sans font-semibold text-[10px] uppercase tracking-wider mt-1">Discover</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 px-5 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="Plus Jakarta Sans font-semibold text-[10px] uppercase tracking-wider mt-1">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 px-5 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="Confirmation_Number">confirmation_number</span>
+<span class="Plus Jakarta Sans font-semibold text-[10px] uppercase tracking-wider mt-1">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500 px-5 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="Plus Jakarta Sans font-semibold text-[10px] uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    // Top Nav / Logo points to index.html
+    const headers = document.querySelectorAll('header span, header h1, header div.text-orange-600.font-bold');
+    headers.forEach(h => {
+        if(h.innerText && h.innerText.includes('UrbanCurator')) {
+            h.style.cursor = 'pointer';
+            h.addEventListener('click', () => window.location.href = 'index.html');
+        }
+    });
+
+    // Replace all links globally based on text
+    const links = document.querySelectorAll('a');
+    links.forEach(a => {
+        const t = a.innerText.toLowerCase();
+        if (t.includes('dining') || t.includes('beauty') || t.includes('stores')) {
+            a.href = 'stores.html';
+        } else if (t.includes('buy') || t.includes('deal')) {
+            a.href = 'product-detail.html';
+        } else if (t.includes('home')) {
+            a.href = 'index.html';
+        }
+    });
+
+    // Make buttons work
+    const buttons = document.querySelectorAll('button');
+    buttons.forEach(b => {
+        const text = b.innerText.toLowerCase();
+        if (text.includes('buy now') || text.includes('get deal')) {
+            b.addEventListener('click', (e) => {
+                e.stopPropagation();
+                window.location.href = 'product-detail.html';
+            });
+        }
+    });
+
+    // Make cards clickable
+    // In stores.html and index.html, the cards are often divs. We can just add click listeners to images.
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', (e) => {
+            // Find appropriate target
+            if (window.location.pathname.includes('stores.html')) {
+                window.location.href = 'store-detail.html';
+            } else if (window.location.pathname.includes('products.html')) {
+                window.location.href = 'product-detail.html';
+            } else {
+                // Determine based on some context, default to products or stores
+                // Let's just go to store-detail for demo
+                window.location.href = 'store-detail.html';
+            }
+        });
+    });
+
+    // Add a sticky floating nav at the bottom right for easy testing
+    const testNav = document.createElement('div');
+    testNav.style.position = 'fixed';
+    testNav.style.bottom = '20px';
+    testNav.style.right = '20px';
+    testNav.style.backgroundColor = 'rgba(0,0,0,0.8)';
+    testNav.style.color = 'white';
+    testNav.style.padding = '10px';
+    testNav.style.borderRadius = '8px';
+    testNav.style.zIndex = '9999';
+    testNav.style.display = 'flex';
+    testNav.style.flexDirection = 'column';
+    testNav.style.gap = '5px';
+    testNav.style.fontSize = '12px';
+    testNav.innerHTML = `
+        <b>Quick Navigation</b>
+        <a href="index.html" style="color:#FF6B00">Homepage</a>
+        <a href="stores.html" style="color:#FF6B00">Store List</a>
+        <a href="store-detail.html" style="color:#FF6B00">Store Detail</a>
+        <a href="products.html" style="color:#FF6B00">Product List</a>
+        <a href="product-detail.html" style="color:#FF6B00">Product Detail</a>
+    `;
+    document.body.appendChild(testNav);
+});
+</script>
+</body></html>

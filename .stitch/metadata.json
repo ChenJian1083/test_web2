@@ -1,0 +1,17 @@
+{
+  "name": "projects/11487445448826332765",
+  "projectId": "11487445448826332765",
+  "title": "Local Deal Website",
+  "visibility": "PRIVATE",
+  "projectType": "PROJECT_DESIGN",
+  "origin": "STITCH",
+  "deviceType": "DESKTOP",
+  "designTheme": {
+    "colorMode": "LIGHT",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#FF6B00",
+    "saturation": 5
+  },
+  "screens": {}
+}

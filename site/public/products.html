@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Steak Dinner Deals | UrbanCurator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#ff7a2f",
+                    "primary-dim": "#893600",
+                    "outline-variant": "#abadae",
+                    "surface-container-low": "#eff1f2",
+                    "secondary-container": "#e5e2e1",
+                    "surface-container": "#e6e8ea",
+                    "on-primary": "#fff0ea",
+                    "error": "#b02500",
+                    "surface-dim": "#d1d5d7",
+                    "inverse-surface": "#0c0f10",
+                    "inverse-primary": "#fe6b00",
+                    "surface-container-high": "#e0e3e4",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "surface-container-highest": "#dadddf",
+                    "primary-fixed-dim": "#f66700",
+                    "on-primary-container": "#401500",
+                    "on-tertiary-container": "#523700",
+                    "surface-bright": "#f5f6f7",
+                    "on-error-container": "#520c00",
+                    "tertiary-fixed": "#fbb423",
+                    "surface-tint": "#9c3f00",
+                    "on-surface-variant": "#595c5d",
+                    "on-surface": "#2c2f30",
+                    "on-tertiary-fixed-variant": "#5e4000",
+                    "surface-variant": "#dadddf",
+                    "tertiary-container": "#fbb423",
+                    "on-tertiary-fixed": "#372400",
+                    "on-primary-fixed-variant": "#4f1c00",
+                    "tertiary-dim": "#6b4900",
+                    "primary": "#9c3f00",
+                    "on-tertiary": "#fff1df",
+                    "secondary-dim": "#504f4f",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "on-secondary-container": "#525151",
+                    "tertiary-fixed-dim": "#eba60f",
+                    "on-secondary": "#f5f2f1",
+                    "tertiary": "#7a5400",
+                    "outline": "#757778",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#000000",
+                    "secondary": "#5c5b5b",
+                    "inverse-on-surface": "#9b9d9e",
+                    "primary-fixed": "#ff7a2f",
+                    "on-error": "#ffefec",
+                    "surface": "#f5f6f7",
+                    "on-secondary-fixed": "#403f3f",
+                    "error-container": "#f95630",
+                    "secondary-fixed": "#e5e2e1",
+                    "background": "#f5f6f7",
+                    "on-background": "#2c2f30",
+                    "error-dim": "#b92902"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .brand-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-nav { backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .ghost-border { border: 1px solid rgba(171, 173, 174, 0.15); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-extrabold text-orange-600 tracking-tight cursor-pointer active:scale-95 transition-transform">VividVoucher</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-orange-600 dark:text-orange-400 font-bold border-b-2 border-orange-600 pb-1 hover:text-orange-500 transition-colors duration-200" href="#">Explore</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-orange-500 transition-colors duration-200" href="#">Trending</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium pb-1 hover:text-orange-500 transition-colors duration-200" href="#">Nearby</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<!-- Search Bar -->
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-xl ghost-border w-80">
+<span class="material-symbols-outlined text-outline mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-medium w-full text-on-surface" type="text" value="Steak Dinner"/>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-zinc-600 cursor-pointer active:scale-95 transition-transform" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-zinc-600 cursor-pointer active:scale-95 transition-transform" data-icon="favorite">favorite</span>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden cursor-pointer active:scale-95 transition-transform">
+<img alt="User profile" data-alt="Close-up portrait of a professional man with a friendly expression in a modern office setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_Zq26M8V9vmDr-DL97newq7YGd6uSHedqOmXeLwLSOoHV22mmLIWhkJh0gz3mbnnzhCGU3Phf2bbPo6ZA3BNrGzoqwNGsIv7tblCYbbhWRJB6NaZy6Uk64iqt66Wr5C7TXICWpsARwVX7TlLYRqLE7WFRE0OihwjOQDzdwKXrcw_5IpOKW8PBzaQBGNtzEpufSeqyTkqf1PlFFIiqEDXHNz1hPt2StExWyGOOjS1i6pFOSaSIydjI8FUZiURjnRVCXj3so5NLzMBa"/>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-20 px-6 max-w-screen-2xl mx-auto">
+<!-- Search Results Header -->
+<header class="mb-10">
+<h1 class="text-3xl font-extrabold tracking-tight text-on-surface">Found 124 deals for "Steak Dinner"</h1>
+<p class="text-on-surface-variant mt-2">Curated premium dining experiences in your city.</p>
+</header>
+<div class="flex flex-col md:flex-row gap-10">
+<!-- Sidebar Filters -->
+<aside class="flex flex-col gap-8 w-full md:w-72 lg:w-80 p-6 bg-surface-container-low rounded-xl h-fit sticky top-28">
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface mb-1">Filters</h3>
+<p class="font-body text-xs text-on-surface-variant mb-6">Refine your discovery</p>
+</div>
+<!-- Categories -->
+<section>
+<label class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface-variant mb-4 block">Categories</label>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary transition-colors flex items-center justify-center bg-white">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-100"></div>
+</div>
+<span class="text-sm font-medium text-on-surface">Food</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary transition-colors bg-white"></div>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">Beauty</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary transition-colors bg-white"></div>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">Leisure</span>
+</label>
+</div>
+</section>
+<!-- Price Range -->
+<section>
+<label class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface-variant mb-4 block">Price Range</label>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">$0 - $50</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">$50 - $100</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">$100+</span>
+</label>
+</div>
+</section>
+<!-- Deal Types -->
+<section>
+<label class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface-variant mb-4 block">Deal Type</label>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">Cash Voucher</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface">Set Meal</span>
+</label>
+</div>
+</section>
+<!-- Features -->
+<section>
+<label class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface-variant mb-4 block">Features</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded text-primary focus:ring-primary w-5 h-5 border-outline-variant bg-white" type="checkbox"/>
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface">Free Cancellation</span>
+</label>
+</section>
+<button class="mt-4 w-full bg-primary text-white py-4 rounded-xl font-bold text-sm tracking-wide uppercase shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all duration-200">
+                    Apply Filters
+                </button>
+</aside>
+<!-- Main Grid -->
+<div class="flex-1">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Deal Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-[0_24px_48px_-12px_rgba(44,47,48,0.08)] hover:scale-[1.01] transition-all duration-300 relative">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Succulent thick-cut ribeye steak with a charred crust resting on a dark plate with rosemary garnish and soft candlelight background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARqy3D4rAN2mSFGHr5tpC1ekL26s-JYPcCXqc2LWGL_CfNgSJHedQDTCQH-njckcz47AVCsM61IcFXsKw-X2WQ9dbkS9O1n3oE7UTNY-PIgnGC5ASoDPHSFVC9Oso8bbquWd9kocnY6mtWRYuC7i2KYUrKgcfYJLYF3gR_FyJwHRfmy88FcEW4KoKbxe1l3nEn-lPntFqb_hL2bZpX4PhUXvRMTz3mytGkMqObM9DS0ljx5XDO52HI0-HvCusyx1s4WbSRnJoG7j66"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-fixed font-bold text-[10px] uppercase tracking-widest px-3 py-1.5 rounded-full shadow-sm">Hot Deal</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="text-xs font-bold text-primary tracking-widest uppercase mb-1">The Grill House</p>
+<h3 class="text-xl font-extrabold text-on-surface leading-tight">Dry-Aged Ribeye Set for 2</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="favorite">favorite</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-xs mb-6">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span>Downtown Core • 0.8 km away</span>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-extrabold text-primary">$120</span>
+<span class="text-sm text-outline-variant line-through">$200</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Sales: 500+</p>
+<p class="text-[10px] text-green-600 font-bold uppercase mt-0.5">Limited Slots Left</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Deal Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-[0_24px_48px_-12px_rgba(44,47,48,0.08)] hover:scale-[1.01] transition-all duration-300 relative">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Professional chef slicing a perfectly medium-rare steak on a wooden board with salt flakes scattering, atmospheric steam rising" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuu1rOGnkzYPgexRR8uG-bzkwq8YUioH0Zk6BEC7yGBV2ly3H5z5970nNgLEYcktgmC_y3SIes4s7bBTsBvzTsGi04AycW2dV7V1jKh5sPy5tABS4qOeQ2bgRtmDldLEmXhxgGPa4_MQ4BcB62m7gntikzEwQsdnnTHRXzZbUxA9KlIGXtA8cBFgTJzd4p6PqTwOl_0qzsxDkBf2C_k4Zpkgnc9HV2jYB34fUvxEbRKhha25pk_9YpP38Vi5Ah8e0uky0BK5BTuGpb"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-fixed font-bold text-[10px] uppercase tracking-widest px-3 py-1.5 rounded-full shadow-sm">Trending</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="text-xs font-bold text-primary tracking-widest uppercase mb-1">Prime Cut Steakhouse</p>
+<h3 class="text-xl font-extrabold text-on-surface leading-tight">Signature Wagyu Experience</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="favorite">favorite</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-xs mb-6">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span>Upper East • 1.2 km away</span>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-extrabold text-primary">$185</span>
+<span class="text-sm text-outline-variant line-through">$320</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Sales: 240+</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Deal Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-[0_24px_48px_-12px_rgba(44,47,48,0.08)] hover:scale-[1.01] transition-all duration-300 relative">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Elegant table setting for two with steak, red wine, and soft bokeh city lights in the background of a high-end restaurant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRfy6J_eTsPUODoQtMI6vUxCH7EvYs3StgZyWI7XVZ9I4vBDHNx1F35rkarhA8oMTnea_jyan_ybAbSQmYGrVG7P-2RZrCvWhRgYWAvU2547LGHZnQl4JotNIHjZQLSXVlSLjZTAmWdEqos7_W4jhwJ9sfgIlZ8JC8zjAoYi9GHkVi3HIfUjmT8GBXcNE_anh2wAVdUeeAtMI7lvDK9QzZc0DXZn-am1Q4AiStRRlKjSzz41BeBonjvlBf4corh-YKbtpa45mYVjDo"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-fixed font-bold text-[10px] uppercase tracking-widest px-3 py-1.5 rounded-full shadow-sm">Hot Deal</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="text-xs font-bold text-primary tracking-widest uppercase mb-1">The Butcher's Table</p>
+<h3 class="text-xl font-extrabold text-on-surface leading-tight">4-Course Steak &amp; Wine Night</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="favorite">favorite</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-xs mb-6">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span>Riverside • 2.5 km away</span>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-extrabold text-primary">$95</span>
+<span class="text-sm text-outline-variant line-through">$150</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Sales: 890+</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Deal Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group hover:shadow-[0_24px_48px_-12px_rgba(44,47,48,0.08)] hover:scale-[1.01] transition-all duration-300 relative">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Gourmet steak platter with roasted vegetables and a glossy red wine reduction sauce on a textured stone plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCoA1QyFkWXG5EYW2S1EbTSMjRPOQNx9g6dIHGW8MIeZnyHaLX11Ya-D3BraNZru7a3Pl-S4ZIFRiTWpcXYttWpjoWh00s-aewtiViG2bf7hb617Tqo6HhmI4rMDdxFpK6Z9ojgAa7BDY4JMK6bwH9R7bOBQruE626jaO3nQr5wZT12y7fi23tssn51Uv061GKCbYeqtrJhuV31X97GWSzvyDqbxCaOUGZYx3BFfV9dl3WvM5oSfHq5SOueawvwOjI-A5As9XUWkqn"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="text-xs font-bold text-primary tracking-widest uppercase mb-1">Moo Moo Bistro</p>
+<h3 class="text-xl font-extrabold text-on-surface leading-tight">Executive Steak Lunch Set</h3>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="favorite">favorite</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-xs mb-6">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+<span>Central District • 0.3 km away</span>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-extrabold text-primary">$45</span>
+<span class="text-sm text-outline-variant line-through">$80</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Sales: 1.2k+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination Placeholder -->
+<div class="mt-16 flex justify-center items-center gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<span class="font-headline font-bold text-sm bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center">1</span>
+<span class="font-headline font-bold text-sm text-on-surface-variant hover:text-on-surface cursor-pointer w-10 h-10 rounded-full flex items-center justify-center">2</span>
+<span class="font-headline font-bold text-sm text-on-surface-variant hover:text-on-surface cursor-pointer w-10 h-10 rounded-full flex items-center justify-center">3</span>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-200 dark:bg-zinc-900 w-full mt-20">
+<div class="w-full py-12 px-8 flex flex-col items-center gap-6">
+<span class="text-lg font-bold text-orange-600">VividVoucher</span>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 hover:underline underline-offset-4 decoration-orange-600" href="#">Privacy</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 hover:underline underline-offset-4 decoration-orange-600" href="#">Terms</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 hover:underline underline-offset-4 decoration-orange-600" href="#">Support</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-all duration-300 hover:underline underline-offset-4 decoration-orange-600" href="#">Merchant Portal</a>
+</div>
+<div class="mt-4 flex gap-6">
+<span class="material-symbols-outlined text-zinc-400 hover:text-orange-600 cursor-pointer transition-colors" data-icon="language">language</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-orange-600 cursor-pointer transition-colors" data-icon="share">share</span>
+</div>
+<p class="font-['Inter'] text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 mt-4">© 2024 VividVoucher. The Urban Curator.</p>
+</div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    // Top Nav / Logo points to index.html
+    const headers = document.querySelectorAll('header span, header h1, header div.text-orange-600.font-bold');
+    headers.forEach(h => {
+        if(h.innerText && h.innerText.includes('UrbanCurator')) {
+            h.style.cursor = 'pointer';
+            h.addEventListener('click', () => window.location.href = 'index.html');
+        }
+    });
+
+    // Replace all links globally based on text
+    const links = document.querySelectorAll('a');
+    links.forEach(a => {
+        const t = a.innerText.toLowerCase();
+        if (t.includes('dining') || t.includes('beauty') || t.includes('stores')) {
+            a.href = 'stores.html';
+        } else if (t.includes('buy') || t.includes('deal')) {
+            a.href = 'product-detail.html';
+        } else if (t.includes('home')) {
+            a.href = 'index.html';
+        }
+    });
+
+    // Make buttons work
+    const buttons = document.querySelectorAll('button');
+    buttons.forEach(b => {
+        const text = b.innerText.toLowerCase();
+        if (text.includes('buy now') || text.includes('get deal')) {
+            b.addEventListener('click', (e) => {
+                e.stopPropagation();
+                window.location.href = 'product-detail.html';
+            });
+        }
+    });
+
+    // Make cards clickable
+    // In stores.html and index.html, the cards are often divs. We can just add click listeners to images.
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', (e) => {
+            // Find appropriate target
+            if (window.location.pathname.includes('stores.html')) {
+                window.location.href = 'store-detail.html';
+            } else if (window.location.pathname.includes('products.html')) {
+                window.location.href = 'product-detail.html';
+            } else {
+                // Determine based on some context, default to products or stores
+                // Let's just go to store-detail for demo
+                window.location.href = 'store-detail.html';
+            }
+        });
+    });
+
+    // Add a sticky floating nav at the bottom right for easy testing
+    const testNav = document.createElement('div');
+    testNav.style.position = 'fixed';
+    testNav.style.bottom = '20px';
+    testNav.style.right = '20px';
+    testNav.style.backgroundColor = 'rgba(0,0,0,0.8)';
+    testNav.style.color = 'white';
+    testNav.style.padding = '10px';
+    testNav.style.borderRadius = '8px';
+    testNav.style.zIndex = '9999';
+    testNav.style.display = 'flex';
+    testNav.style.flexDirection = 'column';
+    testNav.style.gap = '5px';
+    testNav.style.fontSize = '12px';
+    testNav.innerHTML = `
+        <b>Quick Navigation</b>
+        <a href="index.html" style="color:#FF6B00">Homepage</a>
+        <a href="stores.html" style="color:#FF6B00">Store List</a>
+        <a href="store-detail.html" style="color:#FF6B00">Store Detail</a>
+        <a href="products.html" style="color:#FF6B00">Product List</a>
+        <a href="product-detail.html" style="color:#FF6B00">Product Detail</a>
+    `;
+    document.body.appendChild(testNav);
+});
+</script>
+</body></html>
